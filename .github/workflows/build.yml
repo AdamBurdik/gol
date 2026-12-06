@@ -32,7 +32,7 @@ jobs:
       - name: Install Ninja and CMake
         uses: jwlawson/actions-setup-cmake@v2
         with:
-          cmake-version: "3.28.x"
+          cmake-version: "4.3.x"
 
       - name: Configure CMake
         run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
