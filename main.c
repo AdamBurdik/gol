@@ -1,4 +1,4 @@
-#include "include/raylib.h"
+#include "raylib.h"
 
 #define ROW_COUNT 96
 #define COLUMN_COUNT 128
